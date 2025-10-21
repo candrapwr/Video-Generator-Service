@@ -1,4 +1,4 @@
-# Layanan Video Generator
+# Video Generator Service
 
 Buat video slideshow dinamis dari campuran gambar dan video, gabungkan dengan audio latar MP3, dan akses seluruh proses melalui REST API modern serta antarmuka web gaya SPA. Proyek ini memanfaatkan MoviePy untuk pemrosesan media dan FastAPI untuk orkestrasi, sehingga cocok melayani banyak request secara paralel dengan nama keluaran MP4 yang diacak.
 
