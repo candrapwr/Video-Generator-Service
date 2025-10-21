@@ -1,0 +1,45 @@
+# macOS metadata
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+Env/
+
+# Logs / run artifacts
+*.log
+*.tmp
+*.temp
+
+# Video outputs & temp jobs
+outputs/
+jobs_tmp/
+output_video.mp4
+output_videoTEMP_MPY_*.mp4
+
+# Editor / IDE specific
+.idea/
+.vscode/
+*.code-workspace
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Node (if ever used for front-end builds)
+node_modules/
+.npm/
+dist/
+build/
+
+# FastAPI / Uvicorn reload artifacts
+.reload-lock

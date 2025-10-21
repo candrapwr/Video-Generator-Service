@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Generator</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <main class="layout">
+        <section class="hero">
+            <h1>Video Generator</h1>
+            <p>Kombinasikan gambar atau video dengan audio lalu render otomatis melalui REST API.</p>
+        </section>
+
+        <section class="card">
+            <form id="generator-form" class="form" autocomplete="off">
+                <div class="form-field">
+                    <label for="media">Media (gambar/video) <span>PNG, JPG, MP4, MOV, WEBM...</span></label>
+                    <div class="file-drop" id="drop-area">
+                        <input type="file" id="media" name="media_files" multiple accept=".png,.jpg,.jpeg,.mp4,.mov,.avi,.mkv,.webm" required>
+                        <span class="file-drop-text">Tarik & letakkan atau klik untuk memilih</span>
+                        <ul id="media-list" class="file-list" hidden></ul>
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="audio">Audio (MP3)</label>
+                    <input type="file" id="audio" name="audio_file" accept=".mp3" required>
+                </div>
+
+                <div class="form-grid">
+                    <label class="form-field">
+                        <span>FPS</span>
+                        <input type="number" name="fps" id="fps" min="10" max="60" value="24">
+                    </label>
+                    <label class="form-field">
+                        <span>Resolusi (mis: 1280x720)</span>
+                        <input type="text" name="resolution" id="resolution" placeholder="(optional)">
+                    </label>
+                </div>
+
+                <label class="toggle">
+                    <input type="checkbox" name="no_zoom" id="no_zoom">
+                    <span class="toggle-slider"></span>
+                    <span class="toggle-label">Matikan efek zoom</span>
+                </label>
+
+                <button type="submit" class="primary-btn">Generate Video</button>
+            </form>
+        </section>
+
+        <section class="status" id="status-panel" hidden>
+            <h2>Status</h2>
+            <div id="status-output" class="status-output"></div>
+        </section>
+    </main>
+
+    <template id="status-template">
+        <article class="job">
+            <header>
+                <small>#<span data-role="job-id"></span></small>
+                <span class="badge" data-role="status"></span>
+            </header>
+            <p data-role="message"></p>
+            <div class="actions" data-role="actions"></div>
+        </article>
+    </template>
+
+    <script src="/static/app.js" type="module"></script>
+</body>
+</html>
