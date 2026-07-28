@@ -132,3 +132,5 @@ Dirilis di bawah **MIT License**. Lihat [LICENSE](./LICENSE).
 Video Generator Service berguna? ⭐ Star repo-nya!
 
 </div>
+
+<!-- repo: Video-Generator-Service · dataSiberLab · 2026 -->
