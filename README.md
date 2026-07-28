@@ -1,4 +1,25 @@
-# Video Generator Service
+<div align="center">
+
+# 🎬 Video Generator Service
+
+**Buat video slideshow dinamis dari campuran gambar & video, gabungkan dengan audio latar MP3.**
+
+REST API modern + antarmuka web gaya SPA. Dibangun dengan MoviePy + FastAPI, melayani banyak request paralel dengan nama keluaran MP4 yang diacak (UUID).
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-REST-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![MoviePy](https://img.shields.io/badge/MoviePy-video-FF6B6B.svg)](https://zulko.github.io/moviepy/)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-required-007808?logo=ffmpeg&logoColor=white)](#menjalankan-api-server)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#)
+[![Status](https://img.shields.io/badge/status-aktif_maintained-success.svg)](#)
+[![Stars](https://img.shields.io/github/stars/candrapwr/Video-Generator-Service?style=social&label=Star)](https://github.com/candrapwr/Video-Generator-Service/stargazers)
+
+</div>
+
+---
+
+> 🌐 Bagian dari **Ekosistem Siber** — dibangun & dirawat oleh **dataSiberLab**.
 
 Buat video slideshow dinamis dari campuran gambar dan video, gabungkan dengan audio latar MP3, dan akses seluruh proses melalui REST API modern serta antarmuka web gaya SPA. Proyek ini memanfaatkan MoviePy untuk pemrosesan media dan FastAPI untuk orkestrasi, sehingga cocok melayani banyak request secara paralel dengan nama keluaran MP4 yang diacak.
 
@@ -98,28 +119,16 @@ Menampilkan semua job yang sedang dipantau (disimpan sementara di memori).
 
 ## Lisensi
 
-```
-MIT License
+Dirilis di bawah **MIT License**. Lihat [LICENSE](./LICENSE).
 
-Copyright (c) 2025 DataSIberLab
+---
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+<div align="center">
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+**Dibuat dengan ❤️ oleh [dataSiberLab](https://datasiber.com)**
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+📧 [candrapwr@datasiber.com](mailto:candrapwr@datasiber.com) · 🌐 [datasiber.com](https://datasiber.com)
 
-Author: candrapwr@datasiber.com
+Video Generator Service berguna? ⭐ Star repo-nya!
+
+</div>
